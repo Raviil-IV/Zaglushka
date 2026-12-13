@@ -4,4 +4,4 @@ services:
     image: study-dashboard-zaglushka
     restart: unless-stopped
     ports:
-      - "${PORT:-8081}:80"
+      - "${PORT:-8080}:80"
